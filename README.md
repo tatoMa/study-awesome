@@ -71,6 +71,7 @@
 - [Web Dev Simplified (A lot of different technique skill sharing)](https://www.youtube.com/c/WebDevSimplified)
 
 - [Freecodecamp (One of the biggest free learning material community)](https://www.youtube.com/c/Freecodecamp)
+- [LearnX](https://learnx.pro) - AI exam prep and quiz generator that turns PDFs, lecture slides, and class notes into exam-style practice quizzes with spaced repetition and a personalized study plan (free to start).
 
 ### 0. Fondation
 
